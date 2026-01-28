@@ -272,12 +272,21 @@
             display: none;
         }
         
+        .mobile-menu-content {
+            display: none;
+        }
+        
+        .mobile-menu-overlay {
+            display: none;
+        }
+        
         @media (max-width: 768px) {
             .mobile-menu {
                 display: block;
             }
             
             .mobile-menu-content {
+                display: block;
                 position: fixed;
                 top: 0;
                 right: -100%;
@@ -296,6 +305,7 @@
             }
             
             .mobile-menu-overlay {
+                display: block;
                 position: fixed;
                 top: 0;
                 left: 0;
@@ -303,7 +313,6 @@
                 bottom: 0;
                 background: rgba(0, 0, 0, 0.5);
                 z-index: 999;
-                display: none;
             }
             
             .mobile-menu-overlay.active {
