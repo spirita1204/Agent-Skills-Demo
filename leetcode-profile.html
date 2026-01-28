@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeetCode - spirita1204</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .leetcode-orange { color: #FFA116; }
+        .leetcode-dark { color: #1A1A1A; }
+        .progress-ring { transform: rotate(-90deg); }
+        .hover-scale { transition: transform 0.2s; }
+        .hover-scale:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <i class="fab fa-bitcoin text-2xl leetcode-orange mr-2"></i>
+                    <span class="font-bold text-xl leetcode-dark">LeetCode</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-orange-500 transition">Explore</a>
+                    <a href="#" class="text-gray-700 hover:text-orange-500 transition">Problems</a>
+                    <a href="#" class="text-gray-700 hover:text-orange-500 transition">Contest</a>
+                    <a href="#" class="text-gray-700 hover:text-orange-500 transition">Discuss</a>
+                    <a href="#" class="text-gray-700 hover:text-orange-500 transition">Interview</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button class="p-2 rounded-full hover:bg-gray-100">
+                        <i class="fas fa-search text-gray-600"></i>
+                    </button>
+                    <button class="p-2 rounded-full hover:bg-gray-100">
+                        <i class="fas fa-bell text-gray-600"></i>
+                    </button>
+                    <img src="https://via.placeholder.com/32" alt="User" class="w-8 h-8 rounded-full">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- User Header Section -->
+        <div class="bg-white rounded-lg shadow-sm p-6 mb-6">
+            <div class="flex flex-col md:flex-row items-center md:items-start space-y-4 md:space-y-0 md:space-x-6">
+                <div class="relative">
+                    <img src="https://via.placeholder.com/120" alt="spirita1204" class="w-24 h-24 rounded-full border-4 border-orange-500">
+                    <div class="absolute bottom-0 right-0 bg-green-500 w-6 h-6 rounded-full border-2 border-white"></div>
+                </div>
+                <div class="flex-1 text-center md:text-left">
+                    <h1 class="text-2xl font-bold leetcode-dark mb-2">spirita1204</h1>
+                    <div class="flex flex-wrap gap-2 justify-center md:justify-start mb-4">
+                        <span class="px-3 py-1 bg-yellow-100 text-yellow-800 rounded-full text-sm font-medium">
+                            <i class="fas fa-crown text-yellow-500 mr-1"></i>Premium
+                        </span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm font-medium">
+                            <i class="fas fa-code text-blue-500 mr-1"></i>Top Performer
+                        </span>
+                        <span class="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-sm font-medium">
+                            <i class="fas fa-fire text-purple-500 mr-1"></i>Active
+                        </span>
+                    </div>
+                    <div class="text-gray-600 mb-4">
+                        <i class="fas fa-calendar-alt mr-2"></i>Joined January 2024 • 
+                        <i class="fas fa-map-marker-alt ml-2 mr-2"></i>Taiwan
+                    </div>
+                    <div class="flex gap-4 text-sm text-gray-600">
+                        <span><strong class="leetcode-orange font-bold">1,247</strong> Followers</span>
+                        <span><strong class="leetcode-orange font-bold">892</strong> Following</span>
+                        <span><strong class="leetcode-orange font-bold">156</strong> Solutions</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+            <div class="bg-white rounded-lg shadow-sm p-6 hover-scale cursor-pointer">
+                <div class="flex items-center justify-between mb-4">
+                    <i class="fas fa-fire text-orange-500 text-2xl"></i>
+                    <span class="text-sm text-gray-500">Streak</span>
+                </div>
+                <div class="text-3xl font-bold leetcode-dark">127</div>
+                <div class="text-sm text-green-600">
+                    <i class="fas fa-arrow-up mr-1"></i>15 days
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-sm p-6 hover-scale cursor-pointer">
+                <div class="flex items-center justify-between mb-4">
+                    <i class="fas fa-trophy text-yellow-500 text-2xl"></i>
+                    <span class="text-sm text-gray-500">Rating</span>
+                </div>
+                <div class="text-3xl font-bold leetcode-dark">2,156</div>
+                <div class="text-sm text-green-600">
+                    <i class="fas fa-arrow-up mr-1"></i>+124
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-sm p-6 hover-scale cursor-pointer">
+                <div class="flex items-center justify-between mb-4">
+                    <i class="fas fa-check-circle text-green-500 text-2xl"></i>
+                    <span class="text-sm text-gray-500">Solved</span>
+                </div>
+                <div class="text-3xl font-bold leetcode-dark">423</div>
+                <div class="text-sm text-gray-600">
+                    <span class="leetcode-orange font-bold">Easy: 189</span> • 
+                    <span class="text-yellow-600 font-bold">Medium: 198</span> • 
+                    <span class="text-red-600 font-bold">Hard: 36</span>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-sm p-6 hover-scale cursor-pointer">
+                <div class="flex items-center justify-between mb-4">
+                    <i class="fas fa-percentage text-blue-500 text-2xl"></i>
+                    <span class="text-sm text-gray-500">Acceptance</span>
+                </div>
+                <div class="text-3xl font-bold leetcode-dark">78.4%</div>
+                <div class="text-sm text-green-600">
+                    <i class="fas fa-arrow-up mr-1"></i>+2.1%
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress Chart -->
+        <div class="bg-white rounded-lg shadow-sm p-6 mb-8">
+            <h2 class="text-xl font-bold leetcode-dark mb-6">Problem Solving Progress</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Difficulty Distribution</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-sm font-medium text-gray-700">Easy</span>
+                                <span class="text-sm text-gray-600">189/600</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-green-500 h-3 rounded-full" style="width: 31.5%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-sm font-medium text-gray-700">Medium</span>
+                                <span class="text-sm text-gray-600">198/1400</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-yellow-500 h-3 rounded-full" style="width: 14.1%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-sm font-medium text-gray-700">Hard</span>
+                                <span class="text-sm text-gray-600">36/500</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-red-500 h-3 rounded-full" style="width: 7.2%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Recent Activity</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                <div>
+                                    <div class="font-medium">Two Sum</div>
+                                    <div class="text-sm text-gray-600">Easy • Runtime: 52ms</div>
+                                </div>
+                            </div>
+                            <span class="text-sm text-gray-500">2h ago</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                                <div>
+                                    <div class="font-medium">Add Two Numbers</div>
+                                    <div class="text-sm text-gray-600">Medium • Runtime: 88ms</div>
+                                </div>
+                            </div>
+                            <span class="text-sm text-gray-500">5h ago</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                            <div class="flex items-center">
+                                <i class="fas fa-times-circle text-red-500 mr-3"></i>
+                                <div>
+                                    <div class="font-medium">Median of Two Sorted Arrays</div>
+                                    <div class="text-sm text-gray-600">Hard • Time Limit Exceeded</div>
+                                </div>
+                            </div>
+                            <span class="text-sm text-gray-500">8h ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skills & Tags -->
+        <div class="bg-white rounded-lg shadow-sm p-6 mb-8">
+            <h2 class="text-xl font-bold leetcode-dark mb-6">Top Skills & Problem Tags</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Most Solved Topics</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-2 bg-blue-100 text-blue-800 rounded-lg text-sm font-medium hover-scale cursor-pointer">
+                            <i class="fas fa-hashtag mr-1"></i>Array (89)
+                        </span>
+                        <span class="px-3 py-2 bg-green-100 text-green-800 rounded-lg text-sm font-medium hover-scale cursor-pointer">
+                            <i class="fas fa-hashtag mr-1"></i>String (67)
+                        </span>
+                        <span class="px-3 py-2 bg-purple-100 text-purple-800 rounded-lg text-sm font-medium hover-scale cursor-pointer">
+                            <i class="fas fa-hashtag mr-1"></i>Dynamic Programming (45)
+                        </span>
+                        <span class="px-3 py-2 bg-red-100 text-red-800 rounded-lg text-sm font-medium hover-scale cursor-pointer">
+                            <i class="fas fa-hashtag mr-1"></i>Tree (38)
+                        </span>
+                        <span class="px-3 py-2 bg-yellow-100 text-yellow-800 rounded-lg text-sm font-medium hover-scale cursor-pointer">
+                            <i class="fas fa-hashtag mr-1"></i>Hash Table (32)
+                        </span>
+                        <span class="px-3 py-2 bg-indigo-100 text-indigo-800 rounded-lg text-sm font-medium hover-scale cursor-pointer">
+                            <i class="fas fa-hashtag mr-1"></i>Graph (28)
+                        </span>
+                        <span class="px-3 py-2 bg-pink-100 text-pink-800 rounded-lg text-sm font-medium hover-scale cursor-pointer">
+                            <i class="fas fa-hashtag mr-1"></i>Linked List (24)
+                        </span>
+                        <span class="px-3 py-2 bg-gray-100 text-gray-800 rounded-lg text-sm font-medium hover-scale cursor-pointer">
+                            <i class="fas fa-hashtag mr-1"></i>Math (19)
+                        </span>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Language Distribution</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <div class="flex items-center">
+                                    <i class="fab fa-python text-blue-500 mr-2"></i>
+                                    <span class="font-medium">Python</span>
+                                </div>
+                                <span class="font-bold">45%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-blue-500 h-3 rounded-full" style="width: 45%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <div class="flex items-center">
+                                    <i class="fab fa-js text-yellow-500 mr-2"></i>
+                                    <span class="font-medium">JavaScript</span>
+                                </div>
+                                <span class="font-bold">30%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-yellow-500 h-3 rounded-full" style="width: 30%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <div class="flex items-center">
+                                    <i class="fab fa-java text-red-500 mr-2"></i>
+                                    <span class="font-medium">Java</span>
+                                </div>
+                                <span class="font-bold">25%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-red-500 h-3 rounded-full" style="width: 25%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Solutions -->
+        <div class="bg-white rounded-lg shadow-sm p-6">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-xl font-bold leetcode-dark">Recent Solutions</h2>
+                <button class="text-orange-500 hover:text-orange-600 font-medium text-sm">
+                    View All <i class="fas fa-arrow-right ml-1"></i>
+                </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="border rounded-lg p-4 hover:shadow-md transition-shadow cursor-pointer">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs font-medium">Easy</span>
+                        <i class="fas fa-bookmark text-gray-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Valid Parentheses</h3>
+                    <div class="text-sm text-gray-600 mb-3">
+                        <i class="fas fa-clock mr-1"></i>42ms • 
+                        <i class="fas fa-memory mr-1"></i>41.5MB
+                    </div>
+                    <div class="flex items-center text-sm">
+                        <i class="fab fa-python text-blue-500 mr-1"></i>
+                        <span class="text-gray-600">Python 3</span>
+                    </div>
+                </div>
+                <div class="border rounded-lg p-4 hover:shadow-md transition-shadow cursor-pointer">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="px-2 py-1 bg-yellow-100 text-yellow-800 rounded text-xs font-medium">Medium</span>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">3Sum Closest</h3>
+                    <div class="text-sm text-gray-600 mb-3">
+                        <i class="fas fa-clock mr-1"></i>68ms • 
+                        <i class="fas fa-memory mr-1"></i>43.2MB
+                    </div>
+                    <div class="flex items-center text-sm">
+                        <i class="fab fa-js text-yellow-500 mr-1"></i>
+                        <span class="text-gray-600">JavaScript</span>
+                    </div>
+                </div>
+                <div class="border rounded-lg p-4 hover:shadow-md transition-shadow cursor-pointer">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="px-2 py-1 bg-red-100 text-red-800 rounded text-xs font-medium">Hard</span>
+                        <i class="fas fa-code text-gray-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Merge K Sorted Lists</h3>
+                    <div class="text-sm text-gray-600 mb-3">
+                        <i class="fas fa-clock mr-1"></i>125ms • 
+                        <i class="fas fa-memory mr-1"></i>44.8MB
+                    </div>
+                    <div class="flex items-center text-sm">
+                        <i class="fab fa-java text-red-500 mr-1"></i>
+                        <span class="text-gray-600">Java 17</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <i class="fab fa-bitcoin text-2xl leetcode-orange mr-2"></i>
+                    <span class="font-bold text-xl leetcode-dark">LeetCode</span>
+                </div>
+                <div class="flex space-x-6 text-sm text-gray-600">
+                    <a href="#" class="hover:text-orange-500 transition">About</a>
+                    <a href="#" class="hover:text-orange-500 transition">FAQ</a>
+                    <a href="#" class="hover:text-orange-500 transition">Contact</a>
+                    <a href="#" class="hover:text-orange-500 transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-orange-500 transition">Terms</a>
+                </div>
+            </div>
+            <div class="text-center text-sm text-gray-500 mt-4">
+                © 2026 LeetCode. Built with passion for coding challenges.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
