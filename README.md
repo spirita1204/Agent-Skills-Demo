@@ -1,9 +1,8 @@
-# LeetCode Profile Enhancement with OpenCode AI Skills
-
 ## 🚀 快速開發流程：OpenCode AI + Agent Skills
 
 本次專案展示如何使用 **OpenCode AI** 結合 **Agent Skills** 快速產出高品質的前端介面。
 
+DEMO : https://spirita1204.github.io/agent-skills/
 ## 🛠️ 開發環境設定
 
 ### 1. 安裝 OpenCode AI
